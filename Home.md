@@ -1,10 +1,10 @@
 Welcome to the DDL-Lab-Meeting-Schedule wiki!
 
-# Reading Schedule for Fall 2015
+# Reading Schedule for Spring 2024
 
 |Order |     Presenter        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
-|1 | Michael Capizzi| [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf)      | 8/28/2015 | GS 906 |
+|1 | Hector Garcia/Dr. Roman-Palacios| [Welcome to the Data Diversity Lab](http://arxiv.org/pdf/1301.3781.pdf)      | 01/16/2024 | Zoom |
 |2 | Marco A. Valenzuela-Escarcega | [Improving distributional similarity with lessons learned from word embeddings](https://tacl2013.cs.columbia.edu/ojs/index.php/tacl/article/viewFile/570/124) | 9/4/2015 | GS 906 |
 |3| Mihai Surdeanu | [Low-Dimensional Embeddings of Logic](http://www.aclweb.org/anthology/W/W14/W14-2409.pdf)|  9/11/2015 | **GS 942** |
 |4| Clayton Morrison | Tutorial on Markov Logic Networks ([based on this paper](http://homes.cs.washington.edu/~pedrod/papers/mlj05.pdf)) | 9/18/2015| GS 906 |

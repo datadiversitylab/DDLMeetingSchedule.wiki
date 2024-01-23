@@ -5,7 +5,7 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 |Order |     Presenter        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
 |1 | Hector Garcia/Dr. Roman-Palacios| [Welcome to the Data Diversity Lab]()      | 01/16/2024 | Zoom |
-|2 | Danielle Van Boxel |BARN](https://tacl2013.cs.columbia.edu/ojs/index.php/tacl/article/viewFile/570/124) | 01/30/2024 | Zoom/Harvill 320C |
+|2 | Danielle Van Boxel |[BARN]() | 01/30/2024 | Zoom/Harvill 320C |
 
 
 ## [Meeting calendar](https://www.google.com/calendar/embed?src=q6e50cd5pno0djt9p2cl57pd4o%40group.calendar.google.com&ctz=America/Phoenix)

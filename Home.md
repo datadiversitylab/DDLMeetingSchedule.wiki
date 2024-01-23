@@ -6,14 +6,14 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 |-------------:|:-------------|:-------------| ----------:| ----------:|
 |01/16/2024 | Introduction to the Lab | Hector Garcia/Dr. Roman-Palacios| [Welcome to the Data Diversity Lab]()  | Zoom|
 |01/30/2024 | Research Talk | Danielle Van Boxel|  BARNstorm & Transform: Modeling with bayesian additive regression methods | Zoom/Harvill 320C|
-|02/13/2024 |  | |   | Zoom |
-|02/27/2024 |  | |  | Zoom |
-|03/19/2024 | | |  | Zoom |
-|04/02/2024 |  | |  | Zoom |
-|04/09/2024 |  | |  | Zoom |
-|04/16/2024 |  | | | Zoom |
-|04/23/2024 |  | |  | Zoom |
-|04/30/2024 |  | |  | Zoom |
+|02/13/2024 |  | |   | Zoom/Harvill 320  |
+|02/27/2024 |  | |  | Zoom/Harvill 320 |
+|03/19/2024 | | |  | Zoom/Harvill 320 |
+|04/02/2024 |  | |  | Zoom/Harvill 320 |
+|04/09/2024 |  | |  | Zoom/Harvill 320 |
+|04/16/2024 |  | | | Zoom/Harvill 320 |
+|04/23/2024 |  | |  | Zoom/Harvill 320 |
+|04/30/2024 |  | |  | Zoom/Harvill 320 |
 
 # Supplementary Materials
 

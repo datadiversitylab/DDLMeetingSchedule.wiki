@@ -2,9 +2,9 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 
 # Presentation Schedule for Spring 2024
 
-|Order |     Presenter        | Paper           | Date  | Location |
+|Date of Lab Meeting | Activity  |   Main  Presentors       | Title of Presentation/Topic of Discussion       | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
-|1 | Hector Garcia/Dr. Roman-Palacios| [Welcome to the Data Diversity Lab]()      | 01/16/2024 | Zoom |
+|01/16/2024 | Hector Garcia/Dr. Roman-Palacios| [Welcome to the Data Diversity Lab]()  | Zoom |
 |2 | Danielle Van Boxel |[BARN]() | 01/30/2024 | Zoom/Harvill 320C |
 
 

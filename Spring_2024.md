@@ -6,6 +6,7 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 |-------------:|:-------------|:-------------| ----------:| ----------:|
 |01/16/2024 | Introduction to the Lab | Hector Garcia/Dr. Roman-Palacios| Welcome to the Data Diversity Lab | Zoom|
 |01/30/2024 | Research Talk | Danielle Van Boxel|  BARNstorm & Transform: Modeling with bayesian additive regression methods | Zoom/Harvill 320C|
+|02/13/2024 | Research Talk | Evan McGinnis | X | Zoom/Harvill 320C |
 |02/13/2024 | Research Talk | Tanisha Lohchab | Species Distribution Models vs Resurvey  | Zoom/Harvill 320C |
 |02/20/2024 | Research Talk | Zeinab Alizadeh | TBA | Zoom/Harvill 320C |
 |02/27/2024 | Research Talk | Jiayue He| Enhanced PPE  | Zoom/Harvill 320C |

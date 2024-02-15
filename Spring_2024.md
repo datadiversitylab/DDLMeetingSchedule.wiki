@@ -8,7 +8,7 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 |01/30/2024 | Research Talk | Danielle Van Boxel|  BARNstorm & Transform: Modeling with bayesian additive regression methods | Zoom/Harvill 320C|
 |02/06/2024 | Research Talk | Evan McGinnis | Weed and crop discrimination in row crops| Zoom/Harvill 320C |
 |02/13/2024 | Research Talk | Tanisha Lohchab | Species Distribution Models vs Resurvey  | Zoom/Harvill 320C |
-|02/20/2024 | Research Talk | Zeinab Alizadeh | TBA | Zoom/Harvill 320C |
+|02/20/2024 | Research Talk | Zeinab Alizadeh | Stochastic Quasi Variational Inequality and Nash Games| Zoom/Harvill 320C |
 |02/27/2024 | Research Talk | Tom Olla| Mobility, Census tracks, Air quality | Zoom/Harvill 320C |
 |03/19/2024 | Research Talk | Ani Chitransh| Bayesian Regressions | Zoom/Harvill 320C |
 |04/02/2024 | Research Talk | Jiayue He| Enhanced PPE  | Zoom/Harvill 320C |

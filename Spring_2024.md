@@ -11,7 +11,7 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 |02/20/2024 | Research Talk | Zeinab Alizadeh | Stochastic Quasi Variational Inequality and Nash Games| Zoom/Harvill 320C |
 |02/27/2024 | Talk | Dr. Roman-Palacios| Lab grants and updates  | Zoom/Harvill 320C |
 |03/12/2024 | Research Talk | Tom Olla| Mobility, Census tracks, Air quality | Zoom/Harvill 320C |
-|03/19/2024 | Research Talk | Ani Chitransh| Bayesian Regressions | Zoom/Harvill 320C |
+|03/26/2024 | Research Talk | Ani Chitransh| Bayesian Regressions | Zoom/Harvill 320C |
 |04/02/2024 | Research Talk | Jiayue He| Enhanced PPE  | Zoom/Harvill 320C |
 |04/09/2024 | Interest Presentation |Danielle Van Boxel | Queer Mathematicians in History | Zoom/Harvill 320C |
 |04/16/2024 | Research Talk | HM Abdul | City 3D shapes | Zoom/Harvill 320C |

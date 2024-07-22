@@ -9,8 +9,7 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 |07/24/2024 | Paper Discussion | Community through Culture: From Insects to Whales| Zoom/Harvill 320C |
 |08/06/2024 | Paper Discussion |  A flexible method for estimating tip diversification rates across a range of speciation and extinction scenarios| Zoom/Harvill 320C |
 |08/20/2024 | Paper Discussion | Hidden state models improve state-dependent diversification approaches, including biogeographical models| Zoom/Harvill 320C |
-|09/03/2024 | Paper Discussion | Detecting the Dependence of Diversification on Multiple Traits from Phylogenetic Trees and Trait Data |Zoom/Harvill 320C |
-|09/17/2024 | Paper Discussion | D-PLACE: A Global Database of Cultural, Linguistic and Environmental Diversity|Zoom/Harvill 320C |
+
 
 
 

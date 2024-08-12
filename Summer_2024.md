@@ -8,6 +8,8 @@ Welcome to the DDL-Lab-Meeting-Schedule wiki!
 |07/03/2024 | Paper Discussion | Diatoms diversify and turn over faster in freshwater than marine environments| Zoom/Harvill 320C |
 |07/24/2024 | Paper Discussion | Community through Culture: From Insects to Whales| Zoom/Harvill 320C |
 |08/13/2024 | Lab member presentation | Michael led research tutorial| Nextcloud call/Harvill 320C |
+|08/13/2024 | Journal Club |  A flexible method for estimating tip diversification rates across a range of speciation and extinction scenarios| Nextcloud call/Harvill 320C |
+
 
 
 

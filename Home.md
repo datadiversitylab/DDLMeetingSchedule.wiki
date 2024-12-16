@@ -8,4 +8,5 @@ Meetings will consist of either: Lab meetings or Journal clubs.
 * [Spring 2024](https://github.com/datadiversitylab/DDL-Lab-Meeting-Schedule/wiki/Spring_2024)
 * [Summer 2024](https://github.com/datadiversitylab/DDL-Lab-Meeting-Schedule/wiki/Summer_2024)
 * [Fall 2024](https://github.com/datadiversitylab/DDLMeetingSchedule/wiki/Fall_2024)
+* [Spring 2025](https://github.com/datadiversitylab/DDLMeetingSchedule/wiki/Spring_2025) 
 

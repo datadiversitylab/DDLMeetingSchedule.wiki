@@ -41,25 +41,25 @@ Second Thursday of the month, 4 pm
 
 Third Thursday of the month, 4 pm
 
-|   Date of Lab Meeting      | Activity  |   Led by      | Title of Presentation/Topic of Discussion       | Location |
-|-------------:|:-------------|:-------------| ----------:| ----------:|
-|January | Collaborative workshop, CVs, research statements | Danielle Van Boxel | TBD | Zoom/Harvill 320C|
-|February | Miller Vick – Chapters 3–5 | Kristen Martinet | TBD | Zoom/Harvill 320C|
-|March | Invited speaker 2: Daniel Portik? (10 mins), Miller Vick – Chapters 6–8 | Ian Estacio | TBD | Zoom/Harvill 320C|
-|April | Invited speaker 3: TBD (10 mins), Linder – Chapters 1–4 | Kiran Basava | TBD | Zoom/Harvill 320C|
-|May | Invited speaker 3: TBD (10 mins), Linder – Chapters 5–7 | Cristian Roman  | TBD | Zoom/Harvill 320C|
+|   Date of Lab Meeting      | Activity  |   Led by      | 
+|-------------:|:-------------|:-------------|
+|January | Collaborative workshop, CVs, research statements | Danielle Van Boxel | 
+|February | Miller Vick – Chapters 3–5 | Kristen Martinet | 
+|March | Invited speaker 2: Daniel Portik? (10 mins), Miller Vick – Chapters 6–8 | Ian Estacio | 
+|April | Invited speaker 3: TBD (10 mins), Linder – Chapters 1–4 | Kiran Basava |
+|May | Invited speaker 3: TBD (10 mins), Linder – Chapters 5–7 | Cristian Roman  |
 
 
 
 ## Misc (hikes, general activities)
 
-|   Date of Lab Meeting      | Activity  |   Led by      | Title of Presentation/Topic of Discussion       | Location |
-|-------------:|:-------------|:-------------| ----------:| ----------:|
-|January | 320D collab art session | Ellie and Isabella | TBD | Zoom/Harvill 320C|
-|February | 320 door art session | Kiran and Paige | TBD | Zoom/Harvill 320C|
-|March | Hike | Yichao | TBD | Zoom/Harvill 320C|
-|April | Biosphere2 visit | Cristian | TBD | Zoom/Harvill 320C|
-|May | Hike | Ian  | TBD | Zoom/Harvill 320C|
+|   Date of Lab Meeting      | Activity  |   Led by      | 
+|-------------:|:-------------|:-------------|
+|January | 320D collab art session | Ellie and Isabella |
+|February | 320 door art session | Kiran and Paige |
+|March | Hike | Yichao |
+|April | Biosphere2 visit | Cristian |
+|May | Hike | Ian  |
 
 
 

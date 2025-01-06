@@ -24,6 +24,19 @@ Wednesdays - 3:30 pm
 |April 30th, 2025 | Invited seminar (TBD?) | TBD | TBD | Zoom/Harvill 320C|
 |May 7th, 2025 | Conferences/grants check-in | TBD | TBD | Zoom/Harvill 320C|
 
+## Journal club
+
+Second Thursday of the month, 4 pm
+
+|   Date of Lab Meeting      | Activity  |   Led by      | Title of Presentation/Topic of Discussion       | Location |
+|-------------:|:-------------|:-------------| ----------:| ----------:|
+|January | TBD | TBD | TBD | Zoom/Harvill 320C|
+|February | TBD | TBD | TBD | Zoom/Harvill 320C|
+|March | TBD | TBD | TBD | Zoom/Harvill 320C|
+|April | TBD | TBD | TBD | Zoom/Harvill 320C|
+|May | TBD | TBD  | TBD | Zoom/Harvill 320C|
+
+
 ## Professional development
 
 Third Thursday of the month, 4 pm

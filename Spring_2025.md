@@ -55,8 +55,8 @@ Third Thursday of the month, 4 pm
 
 |   Date of Lab Meeting      | Activity  |   Led by      | Title of Presentation/Topic of Discussion       | Location |
 |-------------:|:-------------|:-------------| ----------:| ----------:|
-|January | 320D collab art session | Ellie | TBD | Zoom/Harvill 320C|
-|February | 320 door art session | Kiran | TBD | Zoom/Harvill 320C|
+|January | 320D collab art session | Ellie and Isabella | TBD | Zoom/Harvill 320C|
+|February | 320 door art session | Kiran and Paige | TBD | Zoom/Harvill 320C|
 |March | Hike | Yichao | TBD | Zoom/Harvill 320C|
 |April | Biosphere2 visit | Cristian | TBD | Zoom/Harvill 320C|
 |May | Hike | Ian  | TBD | Zoom/Harvill 320C|

@@ -28,13 +28,13 @@ Wednesdays - 3:30 pm
 
 Second Thursday of the month, 4 pm
 
-|   Date of Lab Meeting      | Activity  |   Led by      | Title of Presentation/Topic of Discussion       | Location |
-|-------------:|:-------------|:-------------| ----------:| ----------:|
-|January | TBD | TBD | TBD | Zoom/Harvill 320C|
-|February | TBD | TBD | TBD | Zoom/Harvill 320C|
-|March | TBD | TBD | TBD | Zoom/Harvill 320C|
-|April | TBD | TBD | TBD | Zoom/Harvill 320C|
-|May | TBD | TBD  | TBD | Zoom/Harvill 320C|
+|   Date of Lab Meeting      |  Led by      | Paper       | 
+|-------------:|:-------------| ----------:|
+|January | TBD | TBD |
+|February | TBD | TBD |
+|March |  TBD | TBD |
+|April | TBD | TBD |
+|May |  TBD  | TBD |
 
 
 ## Professional development

@@ -5,9 +5,9 @@
 
 Wednesdays - 3:30 pm
 
-|   Date of Lab Meeting      | Activity  |   Led by      | Title of Presentation/Topic of Discussion       | Location |
+|   Date of Lab Meeting      | Led by  |   Activity      | Title of Presentation/Topic of Discussion       | Location |
 |-------------:|:-------------|:-------------| ----------:| ----------:|
-|January 15th, 2025 | Intro meeting to Spring | Cristian Roman | N/A | Zoom/Harvill 320C|
+|January 15th, 2025 | Cristian Roman | Intro meeting | N/A | Zoom/Harvill 320C|
 |January 22nd, 2025 | TBD | TBD | TBD | Zoom/Harvill 320C|
 |January 29th, 2025 | Michael Nafis | TBD | TBD | Zoom/Harvill 320C|
 |February 5th, 2025 | Kiran Basava | TBD | TBD | Zoom/Harvill 320C|

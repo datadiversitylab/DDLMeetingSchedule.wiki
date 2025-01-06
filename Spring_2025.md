@@ -24,6 +24,8 @@ Wednesdays - 3:30 pm
 |April 30th, 2025 | Invited seminar (TBD?) | TBD | 
 |May 7th, 2025 | Conferences/grants check-in | TBD | 
 
+Session to update websites
+
 ## Journal club
 
 Second Thursday of the month, 4 pm
@@ -60,6 +62,7 @@ Third Thursday of the month, 4 pm
 |March | Hike | Yichao |
 |April | Biosphere2 visit | Cristian |
 |May | Hike | Ian  |
+
 
 
 

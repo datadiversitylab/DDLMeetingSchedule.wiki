@@ -64,5 +64,11 @@ Third Thursday of the month, 4 pm
 |May | Hike | Ian  |
 
 
+## Conferences
+
+Animal Behavior Society 2025 (July 8-12, 2025; https://www.animalbehaviorsociety.org/web/index.php). Kiran
+SICB (https://sicb.org/)
+
+
 
 

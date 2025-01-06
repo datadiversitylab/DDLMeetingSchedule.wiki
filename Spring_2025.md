@@ -5,24 +5,24 @@
 
 Wednesdays - 3:30 pm
 
-|   Date of Lab Meeting      | Led by  |   Activity      | Title of Presentation/Topic of Discussion       | Location |
-|-------------:|:-------------|:-------------| ----------:| ----------:|
-|January 15th, 2025 | Cristian Roman | Intro meeting | N/A | Zoom/Harvill 320C|
-|January 22nd, 2025 | TBD | TBD | TBD | Zoom/Harvill 320C|
-|January 29th, 2025 | Michael Nafis | TBD | TBD | Zoom/Harvill 320C|
-|February 5th, 2025 | Kiran Basava | TBD | TBD | Zoom/Harvill 320C|
-|February 12th, 2025 | Ian Estacio | TBD | TBD | Zoom/Harvill 320C|
-|February 19th, 2025 | Yichao Zeng | TBD | TBD | Zoom/Harvill 320C|
-|February 26th, 2025 | Kennedy Gezella | TBD | TBD | Zoom/Harvill 320C|
-|March 5th, 2025 | Conferences/grants check-in | TBD | TBD | Zoom/Harvill 320C|
-|March 19th, 2025 | Kristen Martinet | TBD | TBD | Zoom/Harvill 320C|
-|March 26th, 2025 | Delaney Scott-Martin | TBD | TBD | Zoom/Harvill 320C|
-|April 2nd, 2025 | Paige Cherry | TBD | TBD | Zoom/Harvill 320C|
-|April 9th, 2025 | Shoma Bommena | Medicine/Unsupervised learning | TBD | Zoom/Harvill 320C|
-|April 16th, 2025 | Cristian Roman | TBD | TBD | Zoom/Harvill 320C|
-|April 23rd, 2025 | Invited seminar (EEB?) | TBD | TBD | Zoom/Harvill 320C|
-|April 30th, 2025 | Invited seminar (TBD?) | TBD | TBD | Zoom/Harvill 320C|
-|May 7th, 2025 | Conferences/grants check-in | TBD | TBD | Zoom/Harvill 320C|
+|   Date of Lab Meeting      | Led by  |   Activity      | 
+|-------------:|:-------------|:-------------| 
+|January 15th, 2025 | Cristian Roman | Intro meeting | 
+|January 22nd, 2025 | TBD | TBD | 
+|January 29th, 2025 | Michael Nafis | TBD | 
+|February 5th, 2025 | Kiran Basava | TBD | 
+|February 12th, 2025 | Ian Estacio | TBD | 
+|February 19th, 2025 | Yichao Zeng | TBD | 
+|February 26th, 2025 | Kennedy Gezella | TBD | 
+|March 5th, 2025 | Conferences/grants check-in | TBD | 
+|March 19th, 2025 | Kristen Martinet | TBD | 
+|March 26th, 2025 | Delaney Scott-Martin | TBD |
+|April 2nd, 2025 | Paige Cherry | TBD | 
+|April 9th, 2025 | Shoma Bommena | Medicine/Unsupervised learning | 
+|April 16th, 2025 | Cristian Roman | TBD | 
+|April 23rd, 2025 | Invited seminar (EEB?) | TBD | 
+|April 30th, 2025 | Invited seminar (TBD?) | TBD | 
+|May 7th, 2025 | Conferences/grants check-in | TBD | 
 
 ## Journal club
 

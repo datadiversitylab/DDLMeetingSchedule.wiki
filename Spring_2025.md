@@ -26,7 +26,7 @@ Wednesdays - 3:30 pm
 
 ## Professional development
 
-Third Thursday of the month, 3 pm
+Third Thursday of the month, 4 pm
 
 |   Date of Lab Meeting      | Activity  |   Led by      | Title of Presentation/Topic of Discussion       | Location |
 |-------------:|:-------------|:-------------| ----------:| ----------:|

@@ -61,7 +61,7 @@ Third Thursday of the month, 4 pm
 |February | 320 door art session | Kiran and Paige |
 |March | Hike | Yichao |
 |April | Biosphere2 visit | Cristian |
-|May | Hike | Ian  |
+|May | Hike and iShowcase (May 7) | Ian + Paige  |
 
 
 ## Conferences

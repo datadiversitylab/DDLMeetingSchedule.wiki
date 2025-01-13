@@ -3,7 +3,7 @@
 
 ## Lab meetings
 
-Wednesdays - 3:30 pm
+Wednesdays - 3:00 pm
 
 |   Date of Lab Meeting      | Led by  |   Activity      | 
 |-------------:|:-------------|:-------------| 

@@ -8,17 +8,17 @@ Wednesdays - 3:00 pm
 |   Date of Lab Meeting      | Led by  |   Activity      | 
 |-------------:|:-------------|:-------------| 
 |January 15th, 2025 | Cristian Roman | Intro meeting | 
-|January 22nd, 2025 | TBD | TBD | 
-|January 29th, 2025 | Michael Nafis | TBD | 
-|February 5th, 2025 | Kiran Basava | TBD | 
-|February 12th, 2025 | Ian Estacio | TBD | 
-|February 19th, 2025 | Yichao Zeng | TBD | 
-|February 26th, 2025 | Kennedy Gezella | TBD | 
+|January 22nd, 2025 | Kristen Martinet | Intro to SSARP and feedback on vignettes | 
+|January 29th, 2025 | Michael Nafis | Practice presentation on BUSCO | 
+|February 5th, 2025 | Kiran Basava | Current progress on the Animal Culture Database | 
+|February 12th, 2025 | Ian Estacio | Agent-based simulations for MAB 2025| 
+|February 19th, 2025 | Yichao Zeng | Case study for ABC-based framework on co-phylogenetic systems | 
+|February 26th, 2025 | Kennedy Gezella | A summary of professional goals | 
 |March 5th, 2025 | Conferences/grants check-in | TBD | 
-|March 19th, 2025 | Kristen Martinet | TBD | 
-|March 26th, 2025 | Delaney Scott-Martin | TBD |
-|April 2nd, 2025 | Paige Cherry | TBD | 
-|April 9th, 2025 | Shoma Bommena | Medicine/Unsupervised learning | 
+|March 19th, 2025 | Kristen Martinet | SSARP? TBD | 
+|March 26th, 2025 | Delaney Scott-Martin | Historic climatic conditions between recently extinct species and their sister taxa |
+|April 2nd, 2025 | Paige Cherry | Island radiations approached from testudinids | 
+|April 9th, 2025 | Shoma Bommena (TBD) | Medicine/Unsupervised learning | 
 |April 16th, 2025 | Cristian Roman | TBD | 
 |April 23rd, 2025 | Invited seminar (EEB?) | TBD | 
 |April 30th, 2025 | Invited seminar (TBD?) | TBD | 
@@ -32,12 +32,13 @@ Second Thursday of the month, 4 pm
 
 |   Date of Lab Meeting      |  Led by      | Paper       | 
 |-------------:|:-------------| ----------:|
-|January | TBD | TBD |
-|February | TBD | TBD |
-|March |  TBD | TBD |
-|April | TBD | TBD |
-|May |  TBD  | TBD |
+|January | Discussion on the sequence | TBD |
+|February | Yichao Zeng | [Biogeography confounds the signal of cospeciation in Batesian mimicry](https://www.sciencedirect.com/science/article/pii/S0960982224013526?via%3Dihub) |
+|March |  Kiran Basava | [Science of science: A multidisciplinary field studying science](https://www.sciencedirect.com/science/article/pii/S240584402412097X#) or [2](https://www.science.org/doi/full/10.1126/science.aao0185) |
+|April* | TBD | TBD |
+|May* |  TBD  | TBD |
 
+*Need to review: https://nextcloud.datadiversitylab.synology.me/apps/onlyoffice/5813995?filePath=%2FData%20Diversity%20Lab%2FLab%20Meetings%2FSpring%202025%2F2025_January_Meeting%2FNotes_Jan15.docx
 
 ## Professional development
 

@@ -35,7 +35,7 @@ Second Thursday of the month, 4 pm
 |January | Discussion on the sequence | TBD |
 |February | Yichao Zeng | [Biogeography confounds the signal of cospeciation in Batesian mimicry](https://www.sciencedirect.com/science/article/pii/S0960982224013526?via%3Dihub) |
 |March |  Kiran Basava | [Science of science: A multidisciplinary field studying science](https://www.sciencedirect.com/science/article/pii/S240584402412097X#) or [2](https://www.science.org/doi/full/10.1126/science.aao0185) |
-|April* | TBD | TBD |
+|April* | Paige Cherry | [Ecological erosion and expanding extinction risk of sharks and rays] (https://www.science.org/doi/10.1126/science.adn1477) |
 |May* |  TBD  | TBD |
 
 *Need to review: https://nextcloud.datadiversitylab.synology.me/apps/onlyoffice/5813995?filePath=%2FData%20Diversity%20Lab%2FLab%20Meetings%2FSpring%202025%2F2025_January_Meeting%2FNotes_Jan15.docx

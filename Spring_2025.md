@@ -13,8 +13,8 @@ Wednesdays - 3:00 pm
 |February 5th, 2025 | Kiran Basava | Current progress on the Animal Culture Database | 
 |February 12th, 2025 | Ian Estacio | Agent-based simulations for MAB 2025| 
 |February 19th, 2025 | Yichao Zeng | Case study for ABC-based framework on co-phylogenetic systems | 
-|February 26th, 2025 | Kennedy Gezella | A summary of professional goals | 
-|March 5th, 2025 | Conferences/grants check-in | TBD | 
+|February 26th, 2025 | Conferences/grants check-in | TBD | 
+|March 5th, 2025 | Paige Cherry & Kennedy Gezella | GITM & A summary of professional goals | 
 |March 19th, 2025 | Kristen Martinet | SSARP? TBD | 
 |March 26th, 2025 | Delaney Scott-Martin | Historic climatic conditions between recently extinct species and their sister taxa |
 |April 2nd, 2025 | Paige Cherry | Island radiations approached from testudinids | 
